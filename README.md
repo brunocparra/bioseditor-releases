@@ -1,19 +1,14 @@
-# BIOS Editor - Releases
+# HBTECH BIOS LAB - Releases
 
-Repositorio publico de releases do **BIOS Editor** - Editor de BIOS de notebooks por HBTech.
+Página de downloads do **HBTECH BIOS LAB**: extrair, editar e recompor BIOS de notebooks e placas-mãe.
 
 ## Download
 
-**[Baixar BIOSEditor_Setup_v1.0.0.exe](https://github.com/brunocparra/bioseditor-releases/releases/latest/download/BIOSEditor_Setup_v1.0.0.exe)**
-
-Ou acesse a pagina de [Releases](../../releases) para baixar o instalador mais recente.
+**[Baixar a versão mais recente](https://github.com/brunocparra/bioseditor-releases/releases/latest)**
 
 ### Como instalar
 
-1. Baixe o instalador acima
+1. Baixe o instalador (`BIOSEditor_Setup_v....exe`)
 2. Execute como administrador
-3. Siga o assistente de instalacao
-
-## Suporte
-
-contato@hbtech.com.br
+3. Siga o assistente de instalação
+4. O programa abre bloqueado: mande o ID da máquina para a HBTECH e cole o código de ativação que receber
